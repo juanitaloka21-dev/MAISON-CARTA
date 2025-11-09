@@ -1,0 +1,280 @@
+/* Reset y base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  background-color: #F5F0E6;
+  color: #5C473A;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #E7D8C9;
+}
+
+header h1 {
+  font-size: 80px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 22px;
+  font-style: italic;
+}
+
+/* Selector de modo */
+.modo-selector {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.modo-selector button {
+  margin: 0 10px;
+  padding: 12px 20px;
+  background-color: #A68C76;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modo-selector button:hover {
+  background-color: #CBB7A3;
+  color: #5C473A;
+}
+
+.modo-selector button.active {
+  background-color: #CBB7A3;
+  color: #5C473A;
+}
+
+/* Navegación */
+nav {
+  background-color: #A68C76;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #FFFFFF;
+  font-weight: bold;
+  padding: 15px 12px;
+  display: block;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+  background-color: #CBB7A3;
+  color: #5C473A;
+}
+
+/* Buscador */
+.buscador {
+  text-align: center;
+  margin: 30px 0;
+}
+
+#searchInput {
+  padding: 10px 15px;
+  width: 300px;
+  border: 1px solid #CBB7A3;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* Main */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  padding: 40px 20px;
+  background-color: #F5F0E6;
+}
+
+/* Secciones */
+main section {
+  width: 800px;
+  margin-bottom: 50px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow-y: auto;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease-out;
+}
+
+main section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Listas */
+section ul {
+  list-style: none;
+  padding: 0;
+}
+
+section li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #E7D8C9;
+  font-size: 18px;
+}
+
+section li span:last-child {
+  font-weight: bold;
+}
+
+/* Subtítulos */
+section h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #5C473A;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #A68C76;
+  color: #FFFFFF;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* WhatsApp */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: #25D366;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+/* Sección Ver QR */
+.ver-qr {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.btn-ver-qr {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #A68C76;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-ver-qr:hover {
+  background-color: #CBB7A3;
+  color: #5C473A;
+}
+
+/* Página QR */
+.qr-page {
+  background-color: #F5F0E6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  text-align: center;
+}
+
+.qr-full img {
+  width: 300px;
+  height: auto;
+  margin: 20px 0;
+}
+
+.btn-volver {
+  padding: 10px 15px;
+  background-color: #A68C76;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Responsivo */
+@media screen and (max-width: 900px) {
+  main section {
+    width: 90%;
+    height: auto;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav li {
+    margin: 5px 0;
+  }
+
+  header h1 {
+    font-size: 48px;
+  }
+
+  header p {
+    font-size: 18px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  #searchInput {
+    width: 90%;
+  }
+}
+nav a.qr-link {
+  background-color: #CBB7A3;
+  color: #5C473A;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+nav a.qr-link:hover {
+  background-color: #E7D8C9;
+  color: #5C473A;
+}

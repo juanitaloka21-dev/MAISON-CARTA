@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison | Carta Digital</title>
+  <link rel="stylesheet" href="style.css" />
+  
+
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Maison</h1>
+      <p class="slogan">Un rincón para saborear el momento</p>
+    </header>
+
+    <div class="modo-selector">
+      <button id="btnCafe" class="active">☕ Menú Café</button>
+      <button id="btnBar">🍸 Menú Bar</button>
+    </div>
+
+    <!-- Navegación Menú Café -->
+    <nav id="navCafe">
+      <ul>
+        <li><a href="#cafes">Cafés</a></li>
+        <li><a href="#especialidades">Especialidades</a></li>
+        <li><a href="#jugos">Jugos</a></li>
+        <li><a href="#pasteleria">Pastelería</a></li>
+        <li><a href="#bebidas">Bebidas Frías</a></li>
+        <li><a href="qr.html" class="qr-link">QR</a></li>
+      </ul>
+    </nav>
+
+    <!-- Navegación Menú Bar -->
+    <nav id="navBar" style="display: none;">
+      <ul>
+        <li><a href="#cocteles">Cócteles de Autor</a></li>
+        <li><a href="#clasicos">Clásicos del Bar</a></li>
+        <li><a href="#cervezas">Cervezas Artesanales</a></li>
+        <li><a href="#botellas">shots y botellas</a></li>
+        <li><a href="#tapas">Tapas y Acompañamientos</a></li>
+        <li><a href="qr.html" class="qr-link"> QR</a></li>
+      </ul>
+    </nav>
+
+    <div class="buscador">
+      <input type="text" id="searchInput" placeholder="Buscar en el menú..." />
+    </div>
+
+    <main>
+      <!-- Menú Café -->
+      <div id="menuCafe">
+        <section id="cafes">
+          <h2>Cafés Clásicos</h2>
+          <ul>
+            <li><span>Espresso</span><span>$6.500</span></li>
+            <li><span>Ristretto</span><span>$6.500</span></li>
+            <li><span>Doppio</span><span>$8.000</span></li>
+            <li><span>Cappuccino</span><span>$8.500</span></li>
+            <li><span>Latte</span><span>$9.000</span></li>
+            <li><span>Flat White</span><span>$9.500</span></li>
+
+          </ul>
+        </section>
+
+        <section id="especialidades">
+          <h2>Especialidades Maison</h2>
+          <ul>
+            <li><span>Cold Brew</span><span>$10.000</span></li>
+            <li><span>Frappé de cafe</span><span>$11.000</span></li>
+            <li><span>Affogato</span><span>$9.000</span></li>
+            <li><span>Malteada de café</span><span>$12.000</span></li>
+            <li><span>Café vienés</span><span>$12.000</span></li>
+            <li><span>Latte de vainilla / caramelo</span><span>$11.000</span></li>
+          </ul>
+        </section>
+
+        <section id="Jugos">
+          <h2>Jugos y smoothies</h2>
+          <ul>
+            <li><span>Jugo natural de naranja</span><span>$7.000</span></li>
+            <li><span>Jugos en agua de / mango / maracuyá / fresa / guanabana / </span><span>$7.500</span></li>
+             <li><span>Jugos en leche de / mango / maracuyá / fresa / guanabana / </span><span>$9.500</span></li>
+            <li><span>Smoothie de frutas tropicales</span><span>$11.000</span></li>
+            <li><span>Smoothie energético (banano, avena, miel)</span><span>$12.000</span></li>
+          </ul>
+        </section>
+
+        <section id="pasteleria">
+          <h2>Pastelería Artesanal</h2>
+          <ul>
+            <li><span>Croissant (mantequilla, chocolate)</span><span>$5.500</span></li>
+            <li><span>Muffins (chocolate, arándanos)</span><span>$7.000</span></li><li><span>Croissant de Mantequilla</span><span>$4.500</span></li>
+            <li><span>Brownie de Chocolate</span><span>$5.000</span></li>
+            <li><span>Tortas por porción (chocolate, vainilla, red velvet)</span><span>$12.000</span></li>
+            <li><span>Churriño brasilero</span><span>$5.000</span></li>
+            <li><span>Galletas artesanales</span><span>$3.500</span></li>
+            <li><span>Panes artesanales</span><span>$4,500</span></li>
+            <li><span>Pasteles individuales (cheesecake, zanahoria)</span><span>$9,500</span></li>
+          </ul>
+        </section>
+
+        <section id="bebidas">
+          <h2>Bebidas Frías</h2>
+          <ul>
+            <li><span>Limonada con Hierbabuena</span><span>$6.000</span></li>
+            <li><span>Té Helado de Frutos Rojos</span><span>$6.000</span></li>
+            <li><span>Frappé Maison</span><span>$8.000</span></li>
+            <li><span>avena del tolima</span><span>$5.000</span></li>
+            <li><span>Té Helado de Frutos Rojos</span><span>$6.000</span></li>
+            <li><span>Milo Frio</span><span>$8.000</span></li>
+            <li><span>gaseosas</span><span>$5.000</span></li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Menú Bar -->
+      <div id="menuBar" style="display: none;">
+        <section id="cocteles">
+          <h2>Cócteles de Autor</h2>
+          <ul>
+            <li><span>Maison Sunset</span><span>$18.000</span></li>
+            <li><span>Lavanda Sour</span><span>$17.000</span></li>
+            <li><span>Espresso Martini</span><span>$19.000</span></li>
+            <li><span>Maison Signature (mezcla de ron, frutas y especias)</span><span>$28.000</span></li>
+            <li><span>Cóctel del mes (rotativo)</span><span>$26.000</span></li>
+            <li><span>Granizado de licores</span><span>$20.000</span></li>
+          </ul>
+        </section>
+
+        <section id="clasicos">
+          <h2>Clásicos del Bar</h2>
+          <ul>
+            <li><span>Mojito</span><span>$22.000</span></li>
+            <li><span>Gin Tonic</span><span>$19.000</span></li>
+            <li><span>Whiskey Sour</span><span>$21.000</span></li>
+            <li><span>Margarita</span><span>$25.000</span></li>
+            <li><span>Negroni</span><span>$24.000</span></li>
+            <li><span>Piña Colada</span><span>$23.000</span></li>
+            <li><span>Aperol Spritz</span><span>$23.500</span></li>
+          </ul>
+        </section>
+
+        <section id="cervezas">
+          <h2>Cervezas Artesanales</h2>
+          <ul>
+            <li><span>IPA Maison</span><span>$12.000</span></li>
+            <li><span>Stout de Café</span><span>$13.000</span></li>
+            <li><span>Amber Ale</span><span>$11.000</span></li>
+            <li><span>Cerveza artesanal local</span><span>$12.000</span></li>
+            <li><span>Cerveza comercial</span><span>$7.500</span></li>
+            <li><span>Cerveza en botella</span><span>$13.500</span></li>
+          </ul>
+        </section>
+
+        <section id="botellas">
+          <h2>shots y botellas</h2>
+          <ul>
+            <li><span>Shot de tequila</span><span>$8.500</span></li>
+            <li><span>Shot de vodka</span><span>$8.500</span></li>
+            <li><span>Shot de licor especial del bartender</span><span>$9.500</span></li>
+            <li><span>copa de vino</span><span>$8.500</span></li>
+            <li><span>botella de tequila</span><span>$120.000</span></li>
+            <li><span>botellas de vodka</span><span>$116.000</span></li>
+            <li><span>botella de ron caldas</span><span>$120.000</span></li>
+            <li><span>botella de Whiskey</span><span>$140.000</span></li>
+          </ul>
+        </section>
+
+        <section id="tapas">
+          <h2>Tapas y Acompañamientos</h2>
+          <ul>
+            <li><span>Tabla de quesos y frutos secos</span><span>$45.000</span></li>
+            <li><span>Bruschettas variadas</span><span>$22.000</span></li>
+            <li><span>Patacones con guacamole</span><span>$14.000</span></li>
+            <li><span>Picadas (mixta de carnes, chorizos y quesos)</span><span>$40.000</span></li>
+            <li><span>Asado para compartir (4 personas)</span><span>$85.000</span></li>
+            <li><span>Patacones con guacamole</span><span>$14.000</span></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>Maison Coffee Bar — Pereira, Colombia</p>
+    </footer>
+
+    <a href="https://wa.me/573044971502?text=Hola%20Maison%2C%20quiero%20hacer%20un%20pedido" class="whatsapp" target="_blank">
+      🟢 Pedir por WhatsApp
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
